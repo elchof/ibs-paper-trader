@@ -1,0 +1,98 @@
+{
+  "fuente": "IC Markets: spread y comision publicados; contrato y swap leidos en MetaTrader",
+  "cuenta_divisa": "USD",
+  "oro": {
+    "spread": 0.09,
+    "comision_usd_lote_lado": 3.5,
+    "tamano_contrato": 100,
+    "digitos": 2,
+    "swap_tipo": "puntos",
+    "swap_largo": -12.6,
+    "swap_corto": -4.6,
+    "swap_triple": "miercoles",
+    "spread_unidad": "precio (dolares)"
+  },
+  "eurusd": {
+    "spread_pips": 0.1,
+    "pip": 0.0001,
+    "comision_usd_lote_lado": 3.5,
+    "tamano_contrato": 100000,
+    "digitos": 5,
+    "swap_tipo": "puntos",
+    "swap_largo": -0.7,
+    "swap_corto": -1,
+    "swap_triple": "miercoles"
+  },
+  "usdjpy": {
+    "spread_pips": 0.11,
+    "pip": 0.01,
+    "comision_usd_lote_lado": 3.5,
+    "tamano_contrato": 100000,
+    "digitos": 3,
+    "swap_tipo": "puntos",
+    "swap_largo": -0.1,
+    "swap_corto": -0.6,
+    "swap_triple": "miercoles"
+  },
+  "gbpusd": {
+    "spread_pips": 0.12,
+    "pip": 0.0001,
+    "comision_usd_lote_lado": 3.5,
+    "tamano_contrato": 100000,
+    "digitos": 5,
+    "swap_tipo": "puntos",
+    "swap_largo": -0.2,
+    "swap_corto": -2.2,
+    "swap_triple": "miercoles"
+  },
+  "sp500": {
+    "spread_puntos": 0.492,
+    "comision_usd_lote_lado": 0,
+    "tamano_contrato": 1,
+    "swap_tipo": "dinero",
+    "swap_divisa": "USD",
+    "swap_largo": -0.31,
+    "swap_corto": -0.26,
+    "swap_triple": "viernes"
+  },
+  "nasdaq100": {
+    "spread_puntos": 1.807,
+    "comision_usd_lote_lado": 0,
+    "tamano_contrato": 1,
+    "swap_tipo": "dinero",
+    "swap_divisa": "USD",
+    "swap_largo": -0.82,
+    "swap_corto": -0.75,
+    "swap_triple": "viernes"
+  },
+  "dax": {
+    "spread_puntos": 1.338,
+    "comision_usd_lote_lado": 0,
+    "tamano_contrato": 1,
+    "swap_tipo": "dinero",
+    "swap_divisa": "EUR",
+    "swap_largo": -0.7,
+    "swap_corto": -1.12,
+    "swap_triple": "viernes"
+  },
+  "us30": {
+    "spread_puntos": 1.09,
+    "comision_usd_lote_lado": 0,
+    "tamano_contrato": 1,
+    "swap_tipo": "dinero",
+    "swap_divisa": "USD",
+    "swap_largo": -2.21,
+    "swap_corto": -1.99,
+    "swap_triple": "viernes"
+  },
+  "jp225": {
+    "spread_puntos": 7.63,
+    "comision_usd_lote_lado": 0,
+    "tamano_contrato": 100,
+    "swap_tipo": "dinero",
+    "swap_divisa": "JPY",
+    "swap_largo": 0,
+    "swap_corto": 0,
+    "swap_triple": "ninguno"
+  }
+}
